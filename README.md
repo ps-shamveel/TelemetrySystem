@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ESP8266 MQTT Telemetry System
 
 A distributed embedded telemetry system that streams multi-sensor data from an Arduino node to a Raspberry Pi using an ESP8266 gateway.
