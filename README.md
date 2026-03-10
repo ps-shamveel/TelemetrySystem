@@ -75,5 +75,3 @@ setup_guide.md
 - distributed embedded systems
 - wireless monitoring
 =======
-# TelemetrySystem
->>>>>>> 6da556ae0af88dbdc7d9991013af2a2793d44210
